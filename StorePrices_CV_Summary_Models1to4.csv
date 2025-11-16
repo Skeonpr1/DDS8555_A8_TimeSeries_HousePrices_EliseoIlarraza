@@ -1,0 +1,5 @@
+Model,Description,Kaggle_Public_RMSLE
+Model 1 – ETS,Exponential Smoothing with additive trend on aggregated daily sales,4.3797
+Model 2 – ARIMA,"ARIMA(1,1,1) on aggregated daily sales",4.3797
+Model 3 – NaiveLast,Naive baseline using last observed training-day total,4.3797
+Model 4 – MA7,7-day moving average of aggregated daily sales,4.3797

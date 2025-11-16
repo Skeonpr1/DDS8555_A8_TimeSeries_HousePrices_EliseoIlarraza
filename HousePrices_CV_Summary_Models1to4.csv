@@ -1,0 +1,5 @@
+Model,Description,Kaggle_Public_RMSLE
+Model 1 – Linear Regression,Baseline linear regression on numeric predictors with log(SalePrice),0.34982
+Model 2 – Ridge Regression,Ridge regression with median imputation and log(SalePrice),0.35018
+Model 3 – Random Forest (fixed),"Random forest regressor on numeric predictors, tuned depth and trees",0.15213
+Model 4 – Gradient Boosting,Gradient boosting regressor with learning rate 0.05 and depth 3,0.14395
